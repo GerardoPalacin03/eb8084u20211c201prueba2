@@ -3,6 +3,7 @@ using LuzDelSur.GridOperations.u20211c201prueba2.Shared.Infrastructure.Persisten
 using LuzDelSur.GridOperations.u20211c201prueba2.Shared.Infrastructure.Persistence.EntityFrameworkCore.Interceptors;
 using LuzDelSur.GridOperations.u20211c201prueba2.Substations.Infrastructure.Persistence.EntityFrameworkCore.Configuration.Extensions;
 using LuzDelSur.GridOperations.u20211c201prueba2.Substations.Infrastructure.Persistence.EntityFrameworkCore.Seeding;
+using LuzDelSur.GridOperations.u20211c201prueba2.Outages.Infrastructure.Persistence.EntityFrameworkCore.Configuration.Extensions;
 
 namespace LuzDelSur.GridOperations.u20211c201prueba2.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration;
 
@@ -27,6 +28,7 @@ public class AppDbContext(DbContextOptions options) : DbContext(options)
     {
         base.OnModelCreating(builder);
         builder.ApplySubstationsConfiguration();
+        builder.ApplyOutagesConfiguration();
         // Must be the last call
         builder.UseSnakeCaseNamingConvention();
     }
