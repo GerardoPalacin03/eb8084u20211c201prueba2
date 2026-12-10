@@ -36,4 +36,8 @@
         </EmbeddedResource>
     </ItemGroup>
 
+    <ItemGroup>
+      <Folder Include="Shared\Application\Internal\" />
+    </ItemGroup>
+
 </Project>
