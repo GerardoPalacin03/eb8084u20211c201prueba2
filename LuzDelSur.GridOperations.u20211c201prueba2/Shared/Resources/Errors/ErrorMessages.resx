@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="InvalidRequest" xml:space="preserve"><value>The request has missing fields or invalid values.</value></data>
+  <data name="GenericError" xml:space="preserve"><value>An unexpected error occurred.</value></data>
+  <data name="InvalidAffectedCustomersCount" xml:space="preserve"><value>The affected customers count must be greater than 0.</value></data>
+  <data name="InvalidIncidentCategory" xml:space="preserve"><value>The incident category must be UnplannedFault or ScheduledMaintenance.</value></data>
+  <data name="InvalidCrewLeaderCode" xml:space="preserve"><value>The crew leader code must have the format LDS-CREW-XXX, from 001 to 999.</value></data>
+  <data name="InvalidOrderStatus" xml:space="preserve"><value>The order status must be Pending, InProgress, Completed or Cancelled.</value></data>
+  <data name="InvalidReportedAt" xml:space="preserve"><value>The reported date must have the format yyyy-MM-dd HH:mm:ss.</value></data>
+  <data name="FutureReportedAt" xml:space="preserve"><value>The reported date cannot be in the future (UTC).</value></data>
+  <data name="FeederNotFound" xml:space="preserve"><value>Distribution feeder was not found.</value></data>
+  <data name="FeederRequiresInspection" xml:space="preserve"><value>Distribution feeder requires technical inspection</value></data>
+  <data name="FeederNotAvailable" xml:space="preserve"><value>Distribution feeder already has an active dispatch order.</value></data>
+  <data name="DuplicateDispatchOrder" xml:space="preserve"><value>The dispatch order is already registered.</value></data>
+</root>

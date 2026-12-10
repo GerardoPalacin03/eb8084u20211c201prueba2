@@ -36,4 +36,12 @@
         </EmbeddedResource>
     </ItemGroup>
 
+    <ItemGroup>
+      <Folder Include="Outages\Application\" />
+      <Folder Include="Outages\Domain\Model\" />
+      <Folder Include="Outages\Interfaces\" />
+      <Folder Include="Shared\Application\Internal\" />
+      <Folder Include="Shared\Infrastructure\Persistence\" />
+    </ItemGroup>
+
 </Project>
