@@ -1,6 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using LuzDelSur.GridOperations.u20211c201prueba2.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration.Extensions;
 using LuzDelSur.GridOperations.u20211c201prueba2.Shared.Infrastructure.Persistence.EntityFrameworkCore.Interceptors;
+using LuzDelSur.GridOperations.u20211c201prueba2.Substations.Infrastructure.Persistence.EntityFrameworkCore.Configuration.Extensions;
+using LuzDelSur.GridOperations.u20211c201prueba2.Substations.Infrastructure.Persistence.EntityFrameworkCore.Seeding;
 
 namespace LuzDelSur.GridOperations.u20211c201prueba2.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration;
 
@@ -14,6 +16,9 @@ public class AppDbContext(DbContextOptions options) : DbContext(options)
     {
         // Fills CreatedAt and UpdatedAt
         builder.AddInterceptors(new AuditableEntityInterceptor());
+        builder.UseSeeding((context, _) => DistributionFeederSeeder.Seed(context));
+        builder.UseAsyncSeeding((context, _, cancellationToken) =>
+            DistributionFeederSeeder.SeedAsync(context, cancellationToken));
         base.OnConfiguring(builder);
     }
 
@@ -21,7 +26,7 @@ public class AppDbContext(DbContextOptions options) : DbContext(options)
     protected override void OnModelCreating(ModelBuilder builder)
     {
         base.OnModelCreating(builder);
-
+        builder.ApplySubstationsConfiguration();
         // Must be the last call
         builder.UseSnakeCaseNamingConvention();
     }
