@@ -38,6 +38,7 @@
 
     <ItemGroup>
       <Folder Include="Shared\Application\Internal\" />
+      <Folder Include="Shared\Infrastructure\Persistence\" />
     </ItemGroup>
 
 </Project>
