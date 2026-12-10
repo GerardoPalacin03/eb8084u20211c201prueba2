@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="InvalidRequest" xml:space="preserve"><value>La solicitud tiene campos faltantes o valores inválidos.</value></data>
+  <data name="GenericError" xml:space="preserve"><value>Ocurrió un error inesperado.</value></data>
+  <data name="InvalidAffectedCustomersCount" xml:space="preserve"><value>La cantidad de clientes afectados debe ser mayor que 0.</value></data>
+  <data name="InvalidIncidentCategory" xml:space="preserve"><value>La categoría del incidente debe ser UnplannedFault o ScheduledMaintenance.</value></data>
+  <data name="InvalidCrewLeaderCode" xml:space="preserve"><value>El código del jefe de cuadrilla debe tener el formato LDS-CREW-XXX, de 001 a 999.</value></data>
+  <data name="InvalidOrderStatus" xml:space="preserve"><value>El estado de la orden debe ser Pending, InProgress, Completed o Cancelled.</value></data>
+  <data name="InvalidReportedAt" xml:space="preserve"><value>La fecha de reporte debe tener el formato yyyy-MM-dd HH:mm:ss.</value></data>
+  <data name="FutureReportedAt" xml:space="preserve"><value>La fecha de reporte no puede ser futura (UTC).</value></data>
+  <data name="FeederNotFound" xml:space="preserve"><value>No se encontró el alimentador de distribución.</value></data>
+  <data name="FeederRequiresInspection" xml:space="preserve"><value>El alimentador de distribución requiere inspección técnica</value></data>
+  <data name="FeederNotAvailable" xml:space="preserve"><value>El alimentador de distribución ya tiene una orden de despacho activa.</value></data>
+  <data name="DuplicateDispatchOrder" xml:space="preserve"><value>La orden de despacho ya está registrada.</value></data>
+</root>
