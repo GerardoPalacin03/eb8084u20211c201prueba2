@@ -1,6 +1,10 @@
 using Cortex.Mediator.DependencyInjection;
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
+using LuzDelSur.GridOperations.u20211c201prueba2.Outages.Application.CommandServices;
+using LuzDelSur.GridOperations.u20211c201prueba2.Outages.Application.Internal.CommandServices;
+using LuzDelSur.GridOperations.u20211c201prueba2.Outages.Domain.Repositories;
+using LuzDelSur.GridOperations.u20211c201prueba2.Outages.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
 using LuzDelSur.GridOperations.u20211c201prueba2.Shared.Domain.Repositories;
 using LuzDelSur.GridOperations.u20211c201prueba2.Shared.Infrastructure.Interfaces.AspNetCore.Configuration;
 using LuzDelSur.GridOperations.u20211c201prueba2.Shared.Infrastructure.Persistence.EntityFrameworkCore.Configuration;
@@ -53,6 +57,10 @@ builder.Services.AddCortexMediator([typeof(Program)]);
 builder.Services.AddScoped<IDistributionFeederRepository, DistributionFeederRepository>();
 builder.Services.AddScoped<IDistributionFeederQueryService, DistributionFeederQueryService>();
 builder.Services.AddScoped<ISubstationsContextFacade, SubstationsContextFacade>();
+
+// Outages bounded context
+builder.Services.AddScoped<IOutageDispatchOrderRepository, OutageDispatchOrderRepository>();
+builder.Services.AddScoped<IOutageDispatchOrderCommandService, OutageDispatchOrderCommandService>();
 
 var app = builder.Build();
 
