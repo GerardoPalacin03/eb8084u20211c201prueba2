@@ -36,4 +36,10 @@
         </EmbeddedResource>
     </ItemGroup>
 
+    <ItemGroup>
+      <Folder Include="Shared\Application\Internal\" />
+      <Folder Include="Shared\Infrastructure\Persistence\" />
+      <Folder Include="Shared\Interfaces\" />
+    </ItemGroup>
+
 </Project>
